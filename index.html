@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>FORMULARIO DE HORÁRIO DE ATENDIMENTO</title>
+</head>
+<body>
+    <form method="get" id="formulario">
+
+        <a href="https://www.tbhesportes.com.br/corrida-do-galo-2022/">
+            <img src="galo.png" width="720">
+        </a>
+
+        <h1>📦 Agendamento para Retirada de Kits (somente quem solicitou a separação previamente) – CORRIDA DO GALO 2025.</h1> <br>
+        <h3>Olá! Este formulário é exclusivo para as equipes que já solicitaram previamente a separação dos kits.<br> <br>
+            Escolha abaixo a data e o horário para realizar a retirada dos kits. <br> <br>
+            ⚠️ Atenção: <br>
+            <ul>• Não nos responsabilizamos por itens faltantes após o atendimento.</ul>
+            <ul>• É de responsabilidade do líder da equipe realizar a retirada e transporte dos kits.</ul>
+            <ul>• Para grandes volumes, é obrigatória a presença de pelo menos duas pessoas no momento da retirada.</ul>
+            <ul>• Os agendamentos são de meia em meia hora, das 10h às 19:30h, nos dias 29 e 30 de maio e de 10h às 18:30h no dia 05/07 (sábado).</ul>
+            <ul>• Cada horário só pode ser reservado UMA VEZ.</ul>      
+        </h3>
+
+        <b>Nome da Sua Equipe:</b> <input type="text" id="nomeEquipe" placeholder="*OBRIGATÓRIO"> <br> <br>
+        <b>Nome do Responsável:</b> <input type="text" id="nomeResponsavel" placeholder="*OBRIGATÓRIO"> <br> <br>
+        <b>Telefone para contato:</b> <input type="text" id="contato" placeholder="*OBRIGATÓRIO"> <br> <br>
+
+        <label for="text" id="escolhaDia"><b>DIA</b></label>
+
+        <select id="primeiroSelect" onchange="exibirSelect()">
+            <option value="segundaFeira">SEGUNDA-FEIRA</option>
+            <option value="tercaFeira">TERÇA-FEIRA</option>
+            <option value="quartaFeira">QUARTA-FEIRA</option>
+            <option value="quintaFeira">QUINTA-FEIRA</option>
+            <option value="sextaFeira">SEXTA-FEIRA</option>
+            <option value="sabado">SABADO</option>
+
+        </select>
+
+        <label for="text" id="horario"><b>HORÁRIO</b></label>
+
+        <div id="divSegunda" style="display: block;">
+            <select>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 10:00</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 10:30</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 11:00</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 11:30</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 12:00</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 13:00</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 13:30</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 14:00</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 14:30</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 15:00</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 15:30</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 16:00</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 16:30</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 17:00</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 17:30</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 18:00</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 18:30</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 19:00</option>
+                <option value="true">18/08 | SEGUNDA-FEIRA | 19:30</option>
+
+            </select>
+        </div>    
+
+        <div id="divTerca" style="display: none;">
+            <select>
+                <option value="true">19/08 | TERÇA-FEIRA | 10:00</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 10:30</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 11:00</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 11:30</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 12:00</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 13:00</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 13:30</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 14:00</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 14:30</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 15:00</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 15:30</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 16:00</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 16:30</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 17:00</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 17:30</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 18:00</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 18:30</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 19:00</option>
+                <option value="true">19/08 | TERÇA-FEIRA | 19:30</option>
+
+            </select>
+        </div>    
+
+        <div id="divQuarta" style="display: none;">
+            <select>
+                <option value="true">20/08 | QUARTA-FEIRA | 10:00</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 10:30</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 11:00</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 11:30</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 12:00</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 13:00</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 13:30</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 14:00</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 14:30</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 15:00</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 15:30</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 16:00</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 16:30</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 17:00</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 17:30</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 18:00</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 18:30</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 19:00</option>
+                <option value="true">20/08 | QUARTA-FEIRA | 19:30</option>
+
+            </select>
+        </div>
+
+        <div id="divQuinta" style="display: none;">
+            <select>
+                <option value="true">21/08 | QUINTA-FEIRA | 10:00</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 10:30</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 11:00</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 11:30</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 12:00</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 13:00</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 13:30</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 14:00</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 14:30</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 15:00</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 15:30</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 16:00</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 16:30</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 17:00</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 17:30</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 18:00</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 18:30</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 19:00</option>
+                <option value="true">21/08 | QUINTA-FEIRA | 19:30</option>
+
+            </select>
+
+        </div>
+
+        <div id="divSexta" style="display: none;">
+            <select>
+                <option value="true">22/08 | SEXTA-FEIRA | 10:00</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 10:30</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 11:00</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 11:30</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 12:00</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 13:00</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 13:30</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 14:00</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 14:30</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 15:00</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 15:30</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 16:00</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 16:30</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 17:00</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 17:30</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 18:00</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 18:30</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 19:00</option>
+                <option value="true">22/08 | SEXTA-FEIRA | 19:30</option>
+
+            </select>
+
+        </div>
+
+        <div id="divSabado" style="display: none;">
+            <select>
+                <option value="true">23/08 | SÁBADO | 10:00</option>
+                <option value="true">23/08 | SÁBADO | 10:30</option>
+                <option value="true">23/08 | SÁBADO | 11:00</option>
+                <option value="true">23/08 | SÁBADO | 11:30</option>
+                <option value="true">23/08 | SÁBADO | 12:00</option>
+                <option value="true">23/08 | SÁBADO | 13:00</option>
+                <option value="true">23/08 | SÁBADO | 13:30</option>
+                <option value="true">23/08 | SÁBADO | 14:00</option>
+                <option value="true">23/08 | SÁBADO | 14:30</option>
+                <option value="true">23/08 | SÁBADO | 15:00</option>
+                <option value="true">23/08 | SÁBADO | 15:30</option>
+                <option value="true">23/08 | SÁBADO | 16:00</option>
+                <option value="true">23/08 | SÁBADO | 16:30</option>
+                <option value="true">23/08 | SÁBADO | 17:00</option>
+                <option value="true">23/08 | SÁBADO | 17:30</option>
+                <option value="true">23/08 | SÁBADO | 18:00</option>
+                <option value="true">23/08 | SÁBADO | 18:30</option>
+                <option value="true">23/08 | SÁBADO | 19:00</option>
+                <option value="true">23/08 | SÁBADO | 19:30</option>
+
+            </select>
+
+        </div>
+
+        <br> <br>   
+        <input type="button" id="botao" value="ENVIAR">
+
+
+    </form>
+
+     <script src="script.js"></script>
+</body>
+</html>
